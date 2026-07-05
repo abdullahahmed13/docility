@@ -1,0 +1,127 @@
+.class public final Landroidx/compose/material3/adaptive/layout/HingePolicy$Companion;
+.super Ljava/lang/Object;
+.source "r8-map-id-71ed5eb35f4c5b0c16f1e3bae8b54edbc864ceabaaae6b11406b2a9dee51629d"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/compose/material3/adaptive/layout/HingePolicy;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\n\u0008\u0086\u0003\u0018\u00002\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0002\u0010\u0003R\u0013\u0010\u0004\u001a\u00020\u0005\u00a2\u0006\n\n\u0002\u0010\u0008\u001a\u0004\u0008\u0006\u0010\u0007R\u0013\u0010\t\u001a\u00020\u0005\u00a2\u0006\n\n\u0002\u0010\u0008\u001a\u0004\u0008\n\u0010\u0007R\u0013\u0010\u000b\u001a\u00020\u0005\u00a2\u0006\n\n\u0002\u0010\u0008\u001a\u0004\u0008\u000c\u0010\u0007R\u0013\u0010\r\u001a\u00020\u0005\u00a2\u0006\n\n\u0002\u0010\u0008\u001a\u0004\u0008\u000e\u0010\u0007\u00a8\u0006\u000f"
+    }
+    d2 = {
+        "Landroidx/compose/material3/adaptive/layout/HingePolicy$Companion;",
+        "",
+        "<init>",
+        "()V",
+        "AlwaysAvoid",
+        "Landroidx/compose/material3/adaptive/layout/HingePolicy;",
+        "getAlwaysAvoid-u6eov6g",
+        "()I",
+        "I",
+        "AvoidSeparating",
+        "getAvoidSeparating-u6eov6g",
+        "AvoidOccluding",
+        "getAvoidOccluding-u6eov6g",
+        "NeverAvoid",
+        "getNeverAvoid-u6eov6g",
+        "adaptive-layout"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x0,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Landroidx/compose/material3/adaptive/layout/HingePolicy$Companion;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getAlwaysAvoid-u6eov6g()I
+    .locals 0
+
+    .line 1
+    invoke-static {}, Landroidx/compose/material3/adaptive/layout/HingePolicy;->access$getAlwaysAvoid$cp()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public final getAvoidOccluding-u6eov6g()I
+    .locals 0
+
+    .line 1
+    invoke-static {}, Landroidx/compose/material3/adaptive/layout/HingePolicy;->access$getAvoidOccluding$cp()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public final getAvoidSeparating-u6eov6g()I
+    .locals 0
+
+    .line 1
+    invoke-static {}, Landroidx/compose/material3/adaptive/layout/HingePolicy;->access$getAvoidSeparating$cp()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public final getNeverAvoid-u6eov6g()I
+    .locals 0
+
+    .line 1
+    invoke-static {}, Landroidx/compose/material3/adaptive/layout/HingePolicy;->access$getNeverAvoid$cp()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method

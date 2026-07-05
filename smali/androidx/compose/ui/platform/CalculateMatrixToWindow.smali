@@ -1,0 +1,44 @@
+.class interface abstract Landroidx/compose/ui/platform/CalculateMatrixToWindow;
+.super Ljava/lang/Object;
+.source "r8-map-id-71ed5eb35f4c5b0c16f1e3bae8b54edbc864ceabaaae6b11406b2a9dee51629d"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0004\u0008b\u0018\u00002\u00020\u0001J\u001f\u0010\t\u001a\u00020\u00062\u0006\u0010\u0003\u001a\u00020\u00022\u0006\u0010\u0005\u001a\u00020\u0004H&\u00a2\u0006\u0004\u0008\u0007\u0010\u0008\u00f8\u0001\u0000\u0082\u0002\u0006\n\u0004\u0008!0\u0001\u00a8\u0006\n\u00c0\u0006\u0001"
+    }
+    d2 = {
+        "Landroidx/compose/ui/platform/CalculateMatrixToWindow;",
+        "",
+        "Landroid/view/View;",
+        "view",
+        "Landroidx/compose/ui/graphics/Matrix;",
+        "matrix",
+        "Lo/ktb;",
+        "calculateMatrixToWindow-EL8BTi8",
+        "(Landroid/view/View;[F)V",
+        "calculateMatrixToWindow",
+        "ui"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x0,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# virtual methods
+.method public abstract calculateMatrixToWindow-EL8BTi8(Landroid/view/View;[F)V
+    .param p1    # Landroid/view/View;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # [F
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+.end method
